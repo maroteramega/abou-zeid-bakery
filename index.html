@@ -758,5 +758,16 @@ document.addEventListener('keydown',e=>{
   if((e.ctrlKey||e.metaKey)&&['u','s','p','a','c'].includes(k)&&e.target.tagName!=='INPUT'&&e.target.tagName!=='TEXTAREA')e.preventDefault();
 });
 </script>
+<style>
+@media(max-width:900px){
+  .mtop{display:flex!important;justify-content:space-between!important}
+  .mbnav{display:grid!important;grid-template-columns:repeat(4,1fr)!important}
+  .mchips{display:flex!important}
+  .mlist{display:grid!important}
+  .mquick{display:grid!important;grid-template-columns:repeat(3,1fr)!important}
+  .mrow{display:flex!important}
+  .mtop .cartm i{left:auto;right:-5px}
+}
+</style>
 </body>
 </html>
